@@ -1,6 +1,6 @@
 # Picom mit Blur Effekt
 
-![](http://511401731.swh.strato-hosting.eu/wiki/images/blur.pn)
+![](http://511401731.swh.strato-hosting.eu/wiki/images/blur.png)
 
 Xfce Standard Compositor Deaktivieren (Einstellungen -> Feineinstellung der Fensterverwaltung).
 

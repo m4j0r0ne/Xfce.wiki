@@ -1,4 +1,4 @@
-# Xfce4 Panel mit Abgerundeten Ecken
+# Xfce4 Panel
 ![](http://511401731.swh.strato-hosting.eu/wiki/images/xfce4-panel.png)
 
 In das Verzeichnis wechseln wo sich die gtk.css befindet, sollte sie noch nicht angelegt sein muss das gemacht werden.

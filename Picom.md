@@ -31,6 +31,6 @@ Danach speichern und starten picom.
 
 `picom --experimental-backends --config .config/picom/picom.conf`
 
-Dann sollte man ein schönen Blur Effekt und noch vieles mehr haben, die Intensität kann man natürlich alles in der picom.conf nach seinen wünschen Kofigurieren.
+Dann sollte man ein schönen Blur Effekt und noch vieles mehr haben, die Intensität kann man natürlich in der picom.conf nach seinen wünschen Anpassen.
 
 

@@ -1,3 +1,22 @@
+# Themes
+
+Ich stehe total auf das Dracula Theme!
+
+Download:
+[ Hier bekommst du für alles ein Dracula Theme von GTK bis Spotify](https://draculatheme.com)
+
+Theme Aktivieren:
+
+Einstellungen -> Erscheinungsbild -> Hinzufügen die Datei heraussuchen wo du sie gespeichert hast und Öffnen.
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/theme.png)
+
+Dann solltest du das Theme in der Liste deiner Installierten Themes sehen. 
+nur noch anwählen fertig. 
+
+Und genau so machst du das auch mit Icons, GTK Theme etc.
+
+
 # Xfce4 Panel
 ![](http://511401731.swh.strato-hosting.eu/wiki/images/xfce4-panel.png)
 

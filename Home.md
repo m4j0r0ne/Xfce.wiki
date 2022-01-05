@@ -9,6 +9,11 @@ Ich verlinke immer die Seiten zu dem Tool, das man sich das dann genau anschauen
 
 Ich werde auch meine ganzen Config Dateien, Srcipte, etc. mit hochladen.
 
+Ich werde das Wiki natürlich versuchen immer zu erweitern und auf den neusten Stand halten.
+
+In diesen Sinne viel Spaß beim basteln und viel Erfolg.
+
+**Bitte macht immer Backup´s sollte mal was schief gehen. Gemäß den Sprichwort kein Backup kein Mitleid :D** 
 
 ## Discord
 

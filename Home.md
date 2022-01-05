@@ -20,7 +20,7 @@ Solltet ihr noch Fragen oder irgendwelche anliegen Lob / Kritik dann besucht mic
 
 # Themes
 
-Ich stehe Total auf das Dracula Theme!
+Ich bin totaler Dracula Theme Fan!
 
 Download:
 [ Hier bekommst du für alles ein Dracula Theme von GTK bis Spotify](https://draculatheme.com)

@@ -12,7 +12,8 @@ Einstellungen -> Erscheinungsbild -> Hinzufügen die Datei heraussuchen wo du si
 ![](http://511401731.swh.strato-hosting.eu/wiki/images/theme.png)
 
 Dann solltest du das Theme in der Liste deiner Installierten Themes sehen. 
-nur noch anwählen fertig. 
+
+Nur noch anwählen fertig. 
 
 Und genau so machst du das auch mit Icons, GTK Theme etc.
 

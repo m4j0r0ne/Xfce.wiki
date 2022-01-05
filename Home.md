@@ -1,3 +1,23 @@
+# Vorwort
+
+Hallo,
+ich schreibe hier ein kleines Wiki meine XFCE Customizing. Ich werde aber nicht bei allen ins Detail
+gehen das wäre dann zu viel.
+
+Ich verlinke immer die Seiten zu dem Tool, das man sich das dann genau anschauen kann.
+
+Ich werde auch meine ganzen Config Dateien, Srcipte, etc. mit hochladen.
+
+
+## Discord
+
+Solltet ihr noch Fragen oder irgendwelche anliegen Lob / Kritik dann besucht mich einfach auf mein Discord Server.
+
+
+[Join m4j0r.one Discord Server](https://discord.com/invite/7AaVqVnwXc)
+
+
+
 # Themes
 
 Ich stehe Total auf das Dracula Theme!

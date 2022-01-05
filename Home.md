@@ -132,6 +132,7 @@ Für Detailliertere Informationen über cava und dessen Konfiguration:
 
 Da mir die Standard Notification von XFCE nicht gefällt und man die nicht wirklich gut anpassen kann besonders auf Multi Monitor Systemen nutze Ich Dunst der ist super Anpassbar etc.
 
+
 Installation:
 
 `sudo pacman -S dunst`
@@ -139,6 +140,10 @@ Installation:
 Konfiguration:
 
 `nano ~/.config/dunst/dunstrc`
+
+Bevor du Dunst startest solltest du aber den Standard Notification Dienst ausschalten.
+
+Einstellungen -> Benachtichtigungen -> Auschalten
 
 Starten:
 

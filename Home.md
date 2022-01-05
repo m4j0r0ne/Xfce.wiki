@@ -105,5 +105,25 @@ Danach speichern und starten picom.
 
 Dann sollte man ein schönen Blur Effekt und noch vieles mehr haben, die Intensität kann man natürlich in der picom.conf nach seinen wünschen Anpassen.
 
+# Cava Sound Visualisirung
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon1.png)
+
+
+Installation:
+
+`pamac install cava`
+
+Config nach seinen wünschen anpassen mit den Editor deiner Wahl:
+
+`nano ~/.config/cava/config`
+
+Starten:
+
+`cava`
+
+
+
+
 
 

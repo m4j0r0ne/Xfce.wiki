@@ -126,7 +126,25 @@ Für Detailliertere Informationen über cava und dessen Konfiguration:
 
 [Findest du hier](https://github.com/karlstav/cava)
 
+# Dunst Notification
 
+![](http://511401731.swh.strato-hosting.eu/wiki/images/dunst.png)
 
+Da mir die Standard Notification von XFCE nicht gefällt und man die nicht wirklich gut anpassen kann besonders auf Multi Monitor Systemen nutze Ich Dunst der ist super Anpassbar etc.
 
+Installation:
+
+`sudo pacman -S dunst`
+
+Konfiguration:
+
+`nano ~/.config/dunst/dunstrc`
+
+Starten:
+
+`dunst -config ~/.config/dunst/dunstrc`
+
+Für Detailliertere Informationen über Dunst und dessen Konfiguration:
+
+[Findest du hier](https://dunst-project.org)
 

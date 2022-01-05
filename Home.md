@@ -60,7 +60,7 @@ Speichern und Panel neustarten.
 
 `xfce4-panel -r`
 
-# XFCE Genmon + Script
+## XFCE Genmon + Script
 
 Plugin installieren:
 

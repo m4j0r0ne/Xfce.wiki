@@ -22,6 +22,31 @@ Speichern und Panel neustarten.
 
 # XFCE Genmon + Script
 
-Plugin installieren (in meinen Fall)
+Plugin installieren:
 
-``
+`pamac install xfce4-genmon-plugin-git`
+
+Genmon Script herunterladen:
+
+`git clone https://github.com/xtonousou/xfce4-genmon-scripts`
+
+Script in die Leiste einbinden:
+
+Panel Rechtsklick -> Leiste ->Leisteneinstellung -> Objekt -> Hinzufügen
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon.png)
+
+Allgemeine gemein Überwachung -> Hinzufügen 
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon1.png)
+
+Bei befehl kommt nun das Script deiner Wahl hinein. Zeitraum in (s) das ist der Aktualisierungs Zeitraum.
+
+Speichern!
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon2.png)
+
+Fertig.
+
+![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon3.png)
+

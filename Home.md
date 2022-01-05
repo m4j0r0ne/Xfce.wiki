@@ -1,7 +1,8 @@
 # Vorwort
 
 Hallo,
-ich schreibe hier ein kleines Wiki meine XFCE Customizing. Ich werde aber nicht bei allen ins Detail
+
+ich schreibe hier ein kleines Wiki zu mein XFCE Customizing. Ich werde aber nicht bei allen ins Detail
 gehen das wäre dann zu viel.
 
 Ich verlinke immer die Seiten zu dem Tool, das man sich das dann genau anschauen kann.
@@ -60,7 +61,7 @@ Speichern und Panel neustarten.
 
 `xfce4-panel -r`
 
-## XFCE Genmon + Script
+## xfce Genmon + Script
 
 Plugin installieren:
 

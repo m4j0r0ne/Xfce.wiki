@@ -1,6 +1,6 @@
 # Themes
 
-Ich stehe total auf das Dracula Theme!
+Ich stehe Total auf das Dracula Theme!
 
 Download:
 [ Hier bekommst du für alles ein Dracula Theme von GTK bis Spotify](https://draculatheme.com)

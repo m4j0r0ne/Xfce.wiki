@@ -122,6 +122,9 @@ Starten:
 
 `cava`
 
+Für Detailliertere Informationen über cava und dessen Konfiguration:
+
+[Findest du hier](https://github.com/karlstav/cava)
 
 
 

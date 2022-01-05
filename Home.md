@@ -107,7 +107,7 @@ Dann sollte man ein schönen Blur Effekt und noch vieles mehr haben, die Intensi
 
 # Cava Sound Visualisirung
 
-![](http://511401731.swh.strato-hosting.eu/wiki/images/genmon1.png)
+![](http://511401731.swh.strato-hosting.eu/wiki/images/cava.png)
 
 
 Installation:
